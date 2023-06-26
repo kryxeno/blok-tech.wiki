@@ -1,7 +1,5 @@
 # Local Dev Environment
 
-# Editor
-
 Before CMD I used sublime text 3 (because I saw it in a tutorial once). I currently use VSCode like everyone else.
 
 I use the standard font and the theme that I use is 'SynthWave '84'.
