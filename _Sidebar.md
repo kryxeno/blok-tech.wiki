@@ -29,5 +29,4 @@
 ## Meta
 
 - [Feedback](https://github.com/kryxeno/blok-tech/wiki/feedback)
-- [Process](https://github.com/kryxeno/blok-tech/wiki/process)
 - [Resources](https://github.com/kryxeno/blok-tech/wiki/resources)
