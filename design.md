@@ -40,3 +40,7 @@ Another thing that seems to improve designs are shades of shapes in the backgrou
 I created an example of how this design would work.
 
 ![ja](./images/shape1.png)
+
+This is some of the mobile pages redesigned.
+
+![ja](./images/redo_design.png)
